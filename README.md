@@ -1,9 +1,9 @@
 
-# ROBOTIC GRIPPER 
+# ROBOT ARM
 
 HEY GUYS!
 It's me, MIKE!
-This time, I designed a **Robotic Gripper** using *Onshape*.
+This time, I designed a **Robotic ARM** using *Onshape*.
 
 It's a basic robotic arm prototype featuring a rotating base, an adjustable upper assembly, and a two-finger gripper. The goal is to create a simple mechanism that can grab and hold small objects.
 
